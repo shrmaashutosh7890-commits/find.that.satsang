@@ -3,3 +3,4 @@ Flask
 requests
 youtube-transcript-api
 yt-dlp
+gunicorn
